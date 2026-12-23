@@ -123,9 +123,14 @@
     padding-block: 1rem !important;
   }
 
-  main > section:not(#top):not(#portfolio) {
+  main > section#top {
+    border-bottom: none !important;
+  }
+
+  main > section:not(#top) {
     break-before: page;
     page-break-before: always;
+    border-top: none !important;
   }
 
   h2,
