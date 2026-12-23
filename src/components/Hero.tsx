@@ -1,4 +1,4 @@
-import { ArrowUpRight, Calendar, Github, Mail } from 'lucide-react';
+import { ArrowUpRight, Calendar, Github, Mail, Printer } from 'lucide-react';
 import { profile } from '../data/profile';
 
 export function Hero() {
@@ -50,7 +50,7 @@ export function Hero() {
           </div>
         </div>
 
-        <div className="mt-7 flex flex-wrap items-center gap-3">
+        <div className="mt-7 flex flex-wrap items-center gap-3 print:hidden">
           <a
             href={profile.links.github}
             target="_blank"
@@ -74,6 +74,15 @@ export function Hero() {
             <ArrowUpRight className="h-4 w-4 shrink-0 text-slate-400" aria-hidden="true" />
             <span className="sr-only">（新しいタブで開く）</span>
           </a>
+
+          <button
+            type="button"
+            onClick={() => window.print()}
+            className="inline-flex min-h-12 cursor-pointer items-center gap-2 rounded-md border border-slate-300 bg-white px-5 py-2.5 text-base font-semibold text-slate-800 transition-colors hover:border-slate-400 hover:bg-slate-50"
+          >
+            <Printer className="h-4 w-4 shrink-0 text-brand-700" aria-hidden="true" />
+            <span>印刷 / PDF保存</span>
+          </button>
         </div>
 
         <p className="mt-5 inline-flex items-center gap-2 text-sm font-medium text-slate-700 sm:text-base">

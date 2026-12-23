@@ -61,7 +61,7 @@ export function WorkLocationSection() {
           </dl>
         </div>
 
-        <div className="mt-4 grid gap-4 md:grid-cols-2">
+        <div className="mt-4 grid gap-4 md:grid-cols-2 print:grid-cols-2">
           {workLocation.secondary.map((tier) => (
             <div
               key={tier.badge}

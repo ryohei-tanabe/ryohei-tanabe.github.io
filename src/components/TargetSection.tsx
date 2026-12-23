@@ -32,7 +32,7 @@ export function TargetSection() {
               <Briefcase className="h-5 w-5 shrink-0 text-brand-700" aria-hidden="true" />
               <h3 className="text-lg font-bold text-slate-900">志望職種</h3>
             </div>
-            <ul className="mt-4 grid gap-4 md:grid-cols-2">
+            <ul className="mt-4 grid gap-4 md:grid-cols-2 print:grid-cols-2">
               {targetInfo.roles.map((item) => (
                 <li
                   key={item.title}
@@ -54,7 +54,7 @@ export function TargetSection() {
               <Factory className="h-5 w-5 shrink-0 text-brand-700" aria-hidden="true" />
               <h3 className="text-lg font-bold text-slate-900">志望業界</h3>
             </div>
-            <ul className="mt-4 grid gap-4 md:grid-cols-2">
+            <ul className="mt-4 grid gap-4 md:grid-cols-2 print:grid-cols-2">
               {targetInfo.industries.map((item) => (
                 <li
                   key={item.title}

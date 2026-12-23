@@ -84,7 +84,23 @@
 
 @media print {
   @page {
+    size: A4 portrait;
     margin: 12mm;
+  }
+
+  html {
+    font-size: 13.5px;
+  }
+
+  html,
+  body,
+  #root,
+  #root > div,
+  main {
+    display: block !important;
+    min-height: auto !important;
+    height: auto !important;
+    overflow: visible !important;
   }
 
   body {
@@ -121,6 +137,7 @@
 
   figure,
   ol > li,
+  footer,
   .print-avoid-break {
     break-inside: avoid;
     page-break-inside: avoid;

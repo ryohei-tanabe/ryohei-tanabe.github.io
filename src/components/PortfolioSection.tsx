@@ -31,7 +31,7 @@ export function PortfolioSection() {
               href={featuredProject.repoUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex min-h-11 shrink-0 items-center gap-1.5 rounded-md border border-brand-700/25 bg-brand-50 px-4 py-2 text-base font-semibold text-brand-800 transition-colors hover:border-brand-700/40 hover:bg-brand-100"
+              className="inline-flex min-h-11 shrink-0 items-center gap-1.5 rounded-md border border-brand-700/25 bg-brand-50 px-4 py-2 text-base font-semibold text-brand-800 transition-colors hover:border-brand-700/40 hover:bg-brand-100 print:hidden"
             >
               <span>GitHubで見る</span>
               <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
@@ -54,7 +54,7 @@ export function PortfolioSection() {
             ))}
           </ul>
 
-          <div className="mt-6 grid gap-4 md:grid-cols-2">
+          <div className="mt-6 grid gap-4 md:grid-cols-2 print:grid-cols-2">
             {featuredProject.appealAxes.map((axis, idx) => {
               const Icon = idx === 0 ? Cpu : Server;
               return (
@@ -82,7 +82,7 @@ export function PortfolioSection() {
             })}
           </div>
 
-          <div className="mt-6 grid gap-4 md:grid-cols-2">
+          <div className="mt-6 grid gap-4 md:grid-cols-2 print:grid-cols-2">
             {featuredProject.mediaSlots.map((slot, idx) => {
               const SlotIcon = idx === 0 ? Layers : ImageIcon;
               return (
