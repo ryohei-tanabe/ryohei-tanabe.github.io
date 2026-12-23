@@ -143,6 +143,24 @@ export function PortfolioSection() {
               );
             })}
           </div>
+
+          <div className="print-avoid-break hidden print:mt-4 print:flex print:items-center print:gap-3.5 print:rounded-md print:border print:border-slate-200 print:bg-slate-50 print:p-3">
+            <img
+              src="/images/qr-repo.svg"
+              alt={`${featuredProject.name} の GitHub リポジトリ QRコード`}
+              width={72}
+              height={72}
+              className="h-[72px] w-[72px] shrink-0 rounded border border-slate-200 bg-white p-1"
+            />
+            <div className="min-w-0 text-sm text-slate-700">
+              <p className="font-semibold text-slate-900">
+                デモ動画・ソースコード（GitHub）
+              </p>
+              <p lang="en" className="mt-0.5 break-all font-mono text-xs text-slate-600">
+                {featuredProject.repoUrl}
+              </p>
+            </div>
+          </div>
         </article>
       </div>
     </section>
