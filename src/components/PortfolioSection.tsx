@@ -60,7 +60,7 @@ export function PortfolioSection() {
               return (
                 <div
                   key={axis.target}
-                  className="rounded-md border border-slate-200 bg-slate-50/70 p-4 sm:p-5"
+                  className="print-avoid-break rounded-md border border-slate-200 bg-slate-50/70 p-4 sm:p-5"
                 >
                   <div className="flex items-center gap-2">
                     <Icon className="h-5 w-5 shrink-0 text-brand-700" aria-hidden="true" />
