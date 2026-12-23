@@ -8,6 +8,7 @@
 - Vite + React + TypeScript
 - Tailwind CSS v4
 - GitHub Actions による GitHub Pages 自動デプロイ
+- Google Analytics 4（アクセス解析）
 
 ## 構成
 

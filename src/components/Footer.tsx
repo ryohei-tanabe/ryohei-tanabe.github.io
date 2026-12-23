@@ -50,6 +50,9 @@ export function Footer() {
             </a>
           </div>
         </div>
+        <p className="mt-3 text-sm text-slate-600 print:hidden">
+          本サイトではアクセス解析のため Google アナリティクスを使用しています。
+        </p>
       </div>
     </footer>
   );
