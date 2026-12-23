@@ -229,7 +229,7 @@ export const profile = {
     {
       category: 'フロントエンド',
       subtitle: '管理画面刷新・コンポーネント設計・テスト',
-      items: ['TypeScript', 'JavaScript', 'React', 'HTML / CSS', 'Jest'],
+      items: ['TypeScript', 'JavaScript', 'React', 'HTML / CSS'],
     },
     {
       category: '制御・デスクトップ',
