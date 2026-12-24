@@ -52,6 +52,6 @@ npm run preview
 
 ## GitHub Pages デプロイ設定
 
-1. リポジトリ名を `ryohei-tanabe.github.io` として `main` ブランチへ push します。
-2. GitHub リポジトリの **Settings > Pages > Build and deployment > Source** で **GitHub Actions** を選択します。
-3. 以降、`main` への push ごとに `.github/workflows/deploy.yml` が自動でビルド・公開します（push 前のローカルビルドは不要です）。
+1. リポジトリ名を `ryohei-tanabe.github.io` として `main` ブランチへ push 
+2. GitHub リポジトリの **Settings > Pages > Build and deployment > Source** で **GitHub Actions** を選択
+3. 以降、`main` への push ごとに `.github/workflows/deploy.yml` が自動でビルド・公開（push 前のローカルビルドは不要）
