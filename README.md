@@ -38,17 +38,17 @@ npm run preview
 
 ## コンテンツ・画像の更新方法
 
-テキスト・リンク・画像パスは `src/data/profile.ts` に集約しています。
+テキスト・リンク・画像パスは `src/data/profile.ts` に集約。
 
 1. **年齢・内容更新時の最終更新日**
-   - `src/data/profile.ts` の `profile.basicInfo`（年齢など）や経歴を更新した際は、`profile.lastUpdated` の日付もあわせて更新してください。
+   - `src/data/profile.ts` の `profile.basicInfo`（年齢など）や経歴を更新した際は、`profile.lastUpdated` の日付もあわせて要更新。
 2. **お問い合わせフォーム URL**
-   - `src/data/profile.ts` の `profile.links.contact` で管理しています。
+   - `src/data/profile.ts` の `profile.links.contact` で管理。
 3. **画像アセット（`public/images/`）**
    - `public/images/avatar.jpg`：プロフィール画像（ヘッダー・ヒーロー・ファビコン・OGP で使用）
    - `public/images/architecture.png`：制作物のシステム構成図
    - `public/images/demo.gif`：制作物の動作デモ GIF
-   - 差し替える場合は同名ファイルを上書きするか、`src/data/profile.ts` の該当パスを変更してください。
+   - 差し替える場合は同名ファイルを上書きするか、`src/data/profile.ts` の該当パスを変更。
 
 ## GitHub Pages デプロイ設定
 
